@@ -1,6 +1,6 @@
- 😷 Face Mask Detection Using Deep Learning
+# 😷 Face Mask Detection Using Deep Learning
 
- 📌 Project Overview
+## 📌 Project Overview
 
 Face Mask Detection is a Deep Learning and Computer Vision project that detects whether a person is wearing a face mask or not.
 
@@ -9,24 +9,37 @@ The system uses a webcam to capture live video, detect human faces, and classify
 - With Mask
 - Without Mask
 
- 🎯 Objective
+## 🎯 Objective
 
-The main objective of this project is to develop an automated face mask detection system using Deep Learning and OpenCV.
+To develop an automated face mask detection system using Deep Learning and OpenCV.
 
-It helps identify people wearing or not wearing face masks through real-time camera detection.
-
- 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - Python
+- TensorFlow and Keras
 - Deep Learning
-- TensorFlow
-- Keras
 - OpenCV
 - NumPy
 - MobileNetV2
-- Visual Studio Code
+- VS Code
 
-✨ Features
+## 📥 Dataset Download
+
+Download the Face Mask Dataset from Kaggle:
+
+**Dataset Link:** https://www.kaggle.com/datasets/omkargurav/face-mask-dataset
+
+After downloading, extract the dataset and organize the images into the following folders:
+
+```text
+dataset/
+├── with_mask/
+└── without_mask/
+```
+
+Make sure both folders contain their respective face images.
+
+## ✨ Features
 
 - Real-time face detection.
 - Face mask classification.
@@ -34,9 +47,8 @@ It helps identify people wearing or not wearing face masks through real-time cam
 - Detects faces with masks.
 - Detects faces without masks.
 - Displays colored bounding boxes.
-- Easy-to-use application.
 
- 📂 Project Structure
+## 📂 Project Structure
 
 ```text
 Face_Mask_Detection/
@@ -50,94 +62,89 @@ Face_Mask_Detection/
 ├── requirements.txt
 ├── mask_detector.keras
 └── README.md
+```
 
+## ⚙️ Installation and Setup
 
- ⚙️ Installation and Setup
+### Step 1: Clone Repository
 
- Step 1: Clone the Repository
-
-bash
+```bash
 git clone YOUR_GITHUB_REPOSITORY_LINK
+```
 
+### Step 2: Open Project Folder
 
-Step 2: Open Project Folder
-
-bash
+```bash
 cd Face_Mask_Detection
+```
 
+### Step 3: Install Libraries
 
- Step 3: Install Required Libraries
-bash
+```bash
 pip install -r requirements.txt
+```
 
+### Step 4: Train the Model
 
- Step 4: Train the Model
-
-bash
+```bash
 python train_model.py
+```
 
- Step 5: Run the Application
+### Step 5: Run the Application
 
-bash
+```bash
 python app.py
-
+```
 
 The webcam will open and start detecting faces.
 
 Press **Q** to close the application.
 
-🧠 Deep Learning Algorithm
+## 🧠 Algorithms Used
 
- MobileNetV2
+**MobileNetV2:** Used for extracting image features and classifying faces into mask and no-mask categories.
 
-MobileNetV2 is a lightweight Convolutional Neural Network architecture used for image classification.
+**OpenCV:** Used for webcam access, face detection, and displaying prediction results.
 
-In this project, MobileNetV2 extracts image features and helps classify faces into mask and no-mask categories.
+## 🔄 Project Workflow
 
- OpenCV
-
-OpenCV is used to capture webcam video, detect faces, and display the classification results.
- 🔄 Project Workflow
-
-1. Collect face mask images.
-2. Organize images into two categories.
-3. Load and preprocess the dataset.
+1. Download the face mask dataset.
+2. Organize the images into two categories.
+3. Load and preprocess images.
 4. Train the MobileNetV2 model.
-5. Evaluate the trained model.
-6. Save the trained model.
-7. Capture live video using a webcam.
-8. Detect faces using OpenCV.
-9. Predict mask status.
-10. Display the result on the screen.
+5. Save the trained model.
+6. Capture live webcam video.
+7. Detect faces using OpenCV.
+8. Predict mask status.
+9. Display the results.
 
-📊 Expected Output
+## 📊 Expected Output
 
 | Detection | Result |
 |---|---|
 | Person wearing a mask | With Mask |
-| Person not wearing a mask | Without Mask |
+| Person without a mask | Without Mask |
 
-- Green bounding box – With Mask
-- Red bounding box – Without Mask
+- Green box – With Mask
+- Red box – Without Mask
 
-🚀 Future Enhancements
+## 🚀 Future Enhancements
 
 - Detect multiple faces simultaneously.
-- Improve model accuracy using larger datasets.
-- Add a graphical user interface.
+- Improve model accuracy.
 - Add image upload functionality.
 - Generate detection reports.
-- Develop a web-based face mask detection application.
+- Develop a web-based application.
 
-📝 Conclusion
+## 📝 Conclusion
 
-The Face Mask Detection project demonstrates the use of Deep Learning and Computer Vision to identify whether a person is wearing a face mask. By combining MobileNetV2 and OpenCV, the system can perform real-time face mask classification through a webcam.
+This project demonstrates how Deep Learning and Computer Vision can be used to detect face masks in real time. MobileNetV2 and OpenCV work together to classify faces as With Mask or Without Mask.
 
-💻 Project Information
+## 💻 Project Information
 
 - **Project Title:** Face Mask Detection
 - **Domain:** Deep Learning and Computer Vision
-- **Programming Language:** Python
-- **Development Environment:** Visual Studio Code
+- **Language:** Python
 - **Model:** MobileNetV2
+- **IDE:** Visual Studio Code
 - **Application:** Real-Time Face Mask Detection
